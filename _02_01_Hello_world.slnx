@@ -1,5 +1,6 @@
 <Solution>
   <Project Path="02_02_Veriables/02_02_Veriables.csproj" />
   <Project Path="02_03_IO/02_03_IO.csproj" />
+  <Project Path="NullandNullable/02_04_Null&amp;Nullable.csproj" />
   <Project Path="_02_01_Hello_world/_02_01_Hello_world.csproj" />
 </Solution>
